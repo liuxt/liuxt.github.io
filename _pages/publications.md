@@ -5,10 +5,21 @@ permalink: /publications/
 author_profile: true
 ---
 
+2027
+------
+(#corresponding author, \*equal contribution)<br>
+
+
+- **<font color="blue">[INFOCOM '27]</font>** [**Before the Window Closes: Thermal-Aware Elastic Onboard Inference for LEO Satellites**](https://xutongliu.me/publications/)<br>
+Qi Yang, Fan Sun, Fang Dong, **Xutong Liu**, Jian Zhou.<br>
+Accepted by the IEEE International Conference on Computer Communications (**INFOCOM**), 2027 (Acceptance rate: 16.8%).<br>
+
+- **<font color="blue">[AAAI GSR-VLM '26]</font>** [**Online Multi-LLM Selection via Contextual Bandits under Unstructured Context Evolution**](https://arxiv.org/abs/2506.17670)<br>
+Xu Zhu, Bohan Xiong, **Xutong Liu**, Zhi-Qi Cheng.<br>
+Accepted by the AAAI Workshop on Geometric and Spatial Reasoning in Vision-Language Models (**AAAI GSR-VLM Workshop**), 2027.<br>
 
 2026
 ------
-(#corresponding author, \*equal contribution)<br>
 
 - **[Preprint '26]** [**Multi-Turn Semantic Caching for Low-Cost LLM Serving**](https://arxiv.org/abs/2611.01077)<br>
 Baran Atalar, Selly Beyene, **Xutong Liu**, Carlee Joe-Wong.<br>
@@ -16,49 +27,49 @@ Baran Atalar, Selly Beyene, **Xutong Liu**, Carlee Joe-Wong.<br>
 
 - **[<font color="blue">JSAC '26</font>]** [**Communication-Efficient Distributed Learning for Perspective-Aware Visual Inference over Edge-Cloud Networks**](https://xutongliu.me/publications/)<br>
 Zeyu Zhang, Xiangxiang Dai, Peng Yang, Yuedong Xu, **Xutong Liu**, John C.S. Lui.<br>
-Accepted by IEEE Journal on Selected Areas in Communications (**JSAC**), 2026.<br>
+IEEE Journal on Selected Areas in Communications (**JSAC**), 2026.<br>
 
 
 - **[<font color="blue">NeurIPS '26</font>]** [**Steering Frozen LLMs: Adaptive Social Alignment via Online Prompt Routing**](https://arxiv.org/abs/2603.15647)<br>
 Zeyu Zhang, Xiangxiang Dai, Ziyi Han, **Xutong Liu**, John C.S. Lui.<br>
-Accepted by the 40th Annual Conference on Neural Information Processing Systems (**NeurIPS**), 2026.<br>
+The 40th Annual Conference on Neural Information Processing Systems (**NeurIPS**), 2026.<br>
 [[arXiv]](https://arxiv.org/abs/2603.15647) **TL;DR:** CCLUB steers a frozen LLM at inference time by routing each query to a system prompt with a consensus-clustering LinUCB bandit that pools data only where utility and safety similarity agree, so the safety–utility trade-off can shift at inference time without retraining. It achieves sublinear regret and 10.98% higher cumulative reward than the strongest non-prototype baseline.<br>
 
 - **[<font color="blue">NeurIPS '26</font>]** [**HiLoRA: Adaptive Hierarchical LoRA Routing for Training-Free Domain Generalization**](https://arxiv.org/abs/2510.12266)<br>
 Ziyi Han, Huanyu Wang, Zeyu Zhang, Xiangxiang Dai, **Xutong Liu**, John C.S. Lui.<br>
-Accepted by the 40th Annual Conference on Neural Information Processing Systems (**NeurIPS**), 2026.<br>
+The 40th Annual Conference on Neural Information Processing Systems (**NeurIPS**), 2026.<br>
 [[arXiv]](https://arxiv.org/abs/2510.12266) **TL;DR:** HiLoRA is a training-free hierarchical router over LoRA pools that selects LoRAs and their rank-one components at the sequence and token levels via Gaussian likelihoods, provably identifying relevant LoRAs for seen tasks and composing related ones for unseen tasks, with up to 70% normalized accuracy gains in cross-domain generalization.<br>
 
 - **[<font color="blue">NeurIPS '26</font>]** [**Best Arm Identification in Generalized Linear Bandits via Hybrid Feedback**](https://arxiv.org/abs/2605.05745)<br>
 Qirun Zeng, Xuchuang Wang, Jiayi Shen, **Xutong Liu**, Fang Kong, Jinhang Zuo.<br>
-Accepted by the 40th Annual Conference on Neural Information Processing Systems (**NeurIPS**), 2026.<br>
+The 40th Annual Conference on Neural Information Processing Systems (**NeurIPS**), 2026.<br>
 [[arXiv]](https://arxiv.org/abs/2605.05745) **TL;DR:** Unifies absolute reward and relative (dueling) feedback under a shared GLM with a single likelihood-ratio confidence sequence, and proposes HyTS-GLB, a hybrid Track-and-Stop algorithm that adaptively chooses between the two feedback types, with $$\delta$$-correctness, stopping-time guarantees, and a cost-aware extension that favors the feedback with more information per unit cost.<br>
 
 - **[<font color="blue">Mobihoc '26</font>]** [**Continuous Semantic Caching for Low-Cost LLM Serving**](https://research.ece.cmu.edu/lions/Papers/Semantic_LLM_Caching.pdf)<br>
 Baran Atalar, **Xutong Liu**, Jinhang Zuo, Siwei Wang, Wei Chen, Carlee Joe-Wong.<br>
-Accepted by the 27th International Symposium on Theory, Algorithmic Foundations, and Protocol Design for Mobile Networks and Mobile Computing (**Mobihoc**), 2026 (Acceptance rate 23%)<br>
+The 27th International Symposium on Theory, Algorithmic Foundations, and Protocol Design for Mobile Networks and Mobile Computing (**Mobihoc**), 2026 (Acceptance rate 23%)<br>
 [[PDF]](https://research.ece.cmu.edu/lions/Papers/Semantic_LLM_Caching.pdf) [[code]](https://github.com/BaranAtalar/Continuous-Semantic-Caching)
 [[arXiv]](https://arxiv.org/abs/2604.20021) **TL;DR:** The first theoretical framework for semantic LLM caching over a continuous query embedding space, combining dynamic $$\epsilon$$-net discretization with kernel ridge regression to give offline and low-switching online algorithms with sublinear regret and up to 73% lower suboptimality than discrete baselines.<br>
 
 - **[<font color="blue">EMNLP '26</font>]** [**LLM Cache Bandits with Query Heterogeneity for Cost-Efficient Inference**](https://arxiv.org/abs/2509.15515)<br>
 Hantao Yang, Hong Xie, **Xutong Liu**, Defu Lian.<br>
-Accepted by the 2026 Conference on Empirical Methods in Natural Language Processing (**EMNLP** Main Conference), 2026 (Acceptance rate 15.4%)<br>
+The 2026 Conference on Empirical Methods in Natural Language Processing (**EMNLP** Main Conference), 2026 (Acceptance rate 15.4%)<br>
 [[arXiv]](https://arxiv.org/abs/2509.15515) **TL;DR:** Revisits the LLM cache bandit problem with heterogeneous query sizes, casting cache selection as a knapsack problem and giving an accumulation-based online algorithm with improved (and the first problem-dependent) regret bounds that cuts inference cost by about 12%.<br>
 
 
 - **[<font color="blue">UAI '26</font>]** [**FedSteer: Taming Extreme Gradient Staleness in Federated Learning with Corrective Projections and Caching**](https://arxiv.org/pdf/2606.10124)<br>
 Haoran Zhang, Cainã Figueiredo Pereira, Marie Siew, **Xutong Liu**, Carlee Joe-Wong, Rachid El-Azouzi.<br>
-Accepted by the 42nd Conference on Uncertainty in Artificial Intelligence (**UAI**).<br>
+The 42nd Conference on Uncertainty in Artificial Intelligence (**UAI**).<br>
 [[arXiv]](https://arxiv.org/pdf/2606.10124) **TL;DR:** FedSteer corrects the direction of stale updates from inactive federated-learning clients by re-applying their cached projection coordinates to an evolving low-dimensional gradient subspace, yielding an unbiased update that provably minimizes aggregation variance under skewed participation.<br>
 
 - **[DEMO @ ICML '26]** [**Offline Preference Learning with Clustering and Active Data-Augmentation**](https://arxiv.org/abs/2510.26301)<br>
 Jingyuan Liu, Fatemeh Ghaffari, Xuchuang Wang, **Xutong Liu#**, Mohammad Hajiesmaili, Carlee Joe-Wong.<br>
-Accepted by ICML 2026 Workshop on Decision-Making from Offline Datasets to Online Adaptation: Black-Box Optimization to Reinforcement Learning (**DEMO @ ICML '26**).<br>
+ICML 2026 Workshop on Decision-Making from Offline Datasets to Online Adaptation: Black-Box Optimization to Reinforcement Learning (**DEMO @ ICML '26**).<br>
 [[arXiv]](https://arxiv.org/abs/2510.26301) **TL;DR:** Studies offline preference learning from pairwise feedback across users with different tastes, where Off-C²PL clusters users that can safely pool data and an active-data-augmentation extension targets underrepresented preference dimensions, both with suboptimality guarantees.<br>
 
 - **[<font color="blue">SIGKDD '26</font>]** [**Online Learning to Rank under Corruption: A Robust Cascading Bandits Approach**](https://arxiv.org/pdf/2511.03074)<br>
 Fatemeh Ghaffari, Siddarth Sitaraman, **Xutong Liu#**, Xuchuang Wang, Mohammad Hajiesmaili.<br>
-Accepted by ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (**KDD**), 2026. (Acceptance rate 18.5%).<br>
+ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (**KDD**), 2026. (Acceptance rate 18.5%).<br>
 [[arXiv]](https://arxiv.org/pdf/2511.03074) **TL;DR:** M²UCB-V makes cascading bandits for online learning to rank robust to click fraud and other corrupted feedback by combining a calibrated mean-of-medians estimator with a variance-aware UCB and model selection over unknown corruption levels, attaining $$O(KC + K\log T/\Delta)$$ regret that is optimal without corruption and grows only additively with the total corruption $$C$$.<br>
 
 - **[<font color="red">INFOCOM '26</font>, 🏆<font color="red">Top 10 papers in INFOCOM '26</font>]** [**Constraint-Aware Combinatorial Bandits: Theoretical Foundations and Network Applications**](https://arxiv.org/abs/2405.16587)<br>
