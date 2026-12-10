@@ -22,7 +22,7 @@ Research
 ======
 
 My research focuses on developing **structure-aware reinforcement learning (RL) and online learning** algorithms that leverage inherent action, feedback, and agent structures—such as smoothness, sparsity, and clustering—to enable data-efficient, scalable, and robust decision-making.
-I aim to bridge theory and practical applications for **cost-effective LLM serving (rounting/caching/domain adaptation)**, **mobile/edge/cloud co-optimization (VR/AR immersive computing, CDNs)**, and **robust multi-agent learning systems (federated learning systems)**, guided by three core questions:
+I aim to bridge theory and practical applications for cost-effective **LLM serving** (multi-model routing, semantic caching, KV cache transfer), mobile/edge/cloud/satellite **co-optimization** (VR/AR immersive computing, CDNs), and robust **multi-agent learning systems** (federated learning systems), guided by three core questions:
 
 1. **Data Efficiency:** How much offline and/or online data is needed to identify near-optimal policies?
 2. **Scalability:** How can we design algorithms that scale efficiently across high-dimensional action spaces and multiple agents?
@@ -42,9 +42,11 @@ My recent projects focus on building:
 
 🛜 **<font color="blue">Learning and Optimization for Networked AI Systems</font>**:
 
-* **Cost-effective Large Language Model (LLM) Caching/Routing/Adaptation Systems**:<br> [[NeurIPS '26a]](https://arxiv.org/abs/2603.15647), [[NeurIPS '26b]](https://arxiv.org/abs/2510.12266), [[Mobihoc '26]](https://research.ece.cmu.edu/lions/Papers/Semantic_LLM_Caching.pdf), [[EMNLP '26]](https://arxiv.org/abs/2509.15515), [[AAAI '26]](https://arxiv.org/abs/2506.17670), [[INFOCOM '26a]](https://arxiv.org/abs/2508.07675), [[INFOCOM '26b]](https://arxiv.org/abs/2509.19781), [[INFOCOM '26c](https://arxiv.org/abs/2405.16587), 🏆**<font color="red">Top 10 Papers</font>**]
-* **Edge/Cloud Computing**, Multimedia Networking, and IoT Systems:<br> [[IEEE JSAC '26]](https://xutongliu.me/publications/), [[IEEE TMC '26]](https://www.computer.org/csdl/journal/tm/5555/01/11509286/2ggMvIMvqyk), [[ACM MM '24]](https://arxiv.org/abs/2407.20124), [[IEEE/ACM TON '24]](https://research.ece.cmu.edu/lions/Papers/Variance_ToN.pdf), [[INFOCOM '23]](https://research.ece.cmu.edu/lions/Papers/PMC_INFOCOM.pdf), [[IEEE TMC '22]](https://doi.org/10.1109/TMC.2022.3173792), [[INFOCOM '18]](http://appsrv.cse.cuhk.edu.hk/~liuxt/lmg-infocom-18.pdf)
-* **Conversational Recommendation Systems** and Social Network Marketing:<br> [[KDD '26]](https://arxiv.org/pdf/2511.03074), [[KDD '25]](https://arxiv.org/pdf/2505.22254), [[IEEE TKDE '24]](https://ieeexplore.ieee.org/document/10586787), [[AAAI '23]](https://arxiv.org/abs/2303.00315), [[AISTATS '22]](https://proceedings.mlr.press/v151/zuo22a.html)
+* **Cost-efficient Multi-Model Routing** for LLM Serving:<br> [[NeurIPS '26a]](https://arxiv.org/abs/2603.15647), [[NeurIPS '26b]](https://arxiv.org/abs/2510.12266), [[AAAI '26]](https://arxiv.org/abs/2506.17670), [[INFOCOM '26c](https://arxiv.org/abs/2405.16587), 🏆**<font color="red">Top 10 Papers</font>**]
+* **Semantic Caching for Low-Cost LLM Inference**:<br> [[Preprint '26]](https://arxiv.org/abs/2611.01077), [[Mobihoc '26]](https://research.ece.cmu.edu/lions/Papers/Semantic_LLM_Caching.pdf), [[EMNLP '26]](https://arxiv.org/abs/2509.15515), [[INFOCOM '26a]](https://arxiv.org/abs/2508.07675)
+* **KV Cache Transfer and Expert Merging** for MoE and Long-Context Inference:<br> [[INFOCOM '26b]](https://arxiv.org/abs/2509.19781)
+* **Edge/Cloud/Satellite Computing**, Multimedia Networking, and IoT Systems:<br> [[INFOCOM '27]](https://xutongliu.me/publications/), [[IEEE JSAC '26]](https://xutongliu.me/publications/), [[IEEE TMC '26]](https://www.computer.org/csdl/journal/tm/5555/01/11509286/2ggMvIMvqyk), [[ACM MM '24]](https://arxiv.org/abs/2407.20124), [[IEEE/ACM TON '24]](https://research.ece.cmu.edu/lions/Papers/Variance_ToN.pdf), [[INFOCOM '23]](https://research.ece.cmu.edu/lions/Papers/PMC_INFOCOM.pdf), [[IEEE TMC '22]](https://doi.org/10.1109/TMC.2022.3173792), [[INFOCOM '18]](http://appsrv.cse.cuhk.edu.hk/~liuxt/lmg-infocom-18.pdf)
+<!--* **Conversational Recommendation Systems** and Social Network Marketing:<br> [[KDD '26]](https://arxiv.org/pdf/2511.03074), [[KDD '25]](https://arxiv.org/pdf/2505.22254), [[IEEE TKDE '24]](https://ieeexplore.ieee.org/document/10586787), [[AAAI '23]](https://arxiv.org/abs/2303.00315), [[AISTATS '22]](https://proceedings.mlr.press/v151/zuo22a.html)-->
 
 <!---Collaborations
 =======
