@@ -18,7 +18,7 @@ Accepted by the IEEE International Conference on Computer Communications (**INFO
 Xu Zhu, Bohan Xiong, **Xutong Liu**, Zhi-Qi Cheng.<br>
 Accepted by the AAAI Workshop on Geometric and Spatial Reasoning in Vision-Language Models (**AAAI GSR-VLM Workshop**), 2027.<br>
 
-- **[Preprint '26]** [**Multi-Turn Semantic Caching for Low-Cost LLM Serving**](https://arxiv.org/abs/2611.01077)<br>
+- **[Preprint '26]** [**VIBRA: Backward-Compatible Cross-Modal Retrieval with Consensus Barycenters**](https://arxiv.org/html/2611.23606v1)<br>
 Shubing Yang, **Xutong Liu**, Dongfang Zhao.<br>
 [[arXiv]](https://arxiv.org/html/2611.23606v1) [[code]](https://github.com/githubullet/VIBRA)<br>
 
