@@ -22,7 +22,7 @@ Research
 ======
 
 My research focuses on developing **structure-aware reinforcement learning (RL) and online learning** algorithms that leverage inherent action, feedback, and agent structures—such as smoothness, sparsity, and clustering—to enable data-efficient, scalable, and robust decision-making.
-I aim to bridge theory and practical applications for **cost-effective LLM serving (multi-model routing, semantic caching, KV cache transfer)**, **mobile/edge/cloud/satellite co-optimization (VR/AR immersive computing, CDNs)**, and **robust multi-agent learning systems (federated learning systems)**, guided by three core questions:
+I aim to bridge theory and practical applications for cost-effective **LLM serving** (multi-model routing, semantic caching, KV cache transfer), mobile/edge/cloud/satellite **co-optimization** (VR/AR immersive computing, CDNs), and robust **multi-agent learning systems** (federated learning systems), guided by three core questions:
 
 1. **Data Efficiency:** How much offline and/or online data is needed to identify near-optimal policies?
 2. **Scalability:** How can we design algorithms that scale efficiently across high-dimensional action spaces and multiple agents?
