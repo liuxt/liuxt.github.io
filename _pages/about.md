@@ -124,7 +124,7 @@ The 38th International Conference on Machine Learning (**ICML**), **Long Oral**,
 
 News
 ======
-- **Dec 2026**: Our project "[Collaborative Research: NeTS: MIRROR: Mutually-aware Intelligent RAN-App Resource Optimization for Real-time Mobile Applications](https://www.nsf.gov/awardsearch/show-award?AWD_ID=2615737)" has been awarded by the National Science Foundation (NSF), with a total budget of $752K. I serve as the PI at CSS@UW, in collaboration with Prof. Carlee Joe-Wong (ECE@CMU), Prof. Bo Ji (CS@VT), and Prof. Lingjia Liu (ECE@VT). Thank you, NSF!
+- **Dec 2026**: Our project "[Collaborative Research: NeTS: MIRROR: Mutually-aware Intelligent RAN-App Resource Optimization for Real-time Mobile Applications](https://www.nsf.gov/awardsearch/show-award?AWD_ID=2615737)" has been awarded by the National Science Foundation (NSF), with a total budget of $752K. I serve as the PI at CSS@UW, in collaboration with Prof. Carlee Joe-Wong (ECE@CMU), Prof. Bo Ji (CS@VT), and Prof. Lingjia Liu (ECE@VT). Big thank you to NSF and my collaborators!
 - **Oct 2026**: I am invited as an Area Chair for ICML 2027.
 - **Aug 2026**: As one of the **top ten papers in INFOCOM '26**, our paper has been recommended as fast-track for IEEE Transactions on Networking. 
 - **July 2026**: I am invited as an SPC for AAAI 2027.
