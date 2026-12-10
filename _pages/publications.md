@@ -14,9 +14,13 @@ author_profile: true
 Qi Yang, Fan Sun, Fang Dong, **Xutong Liu**, Jian Zhou.<br>
 Accepted by the IEEE International Conference on Computer Communications (**INFOCOM**), 2027 (Acceptance rate: 16.8%).<br>
 
-- **<font color="blue">[AAAI GSR-VLM '26]</font>** [**Online Multi-LLM Selection via Contextual Bandits under Unstructured Context Evolution**](https://arxiv.org/abs/2506.17670)<br>
+- **<font color="blue">[AAAI GSR-VLM '26]</font>** [**Same View, Different History: Measuring Small-Angle Action Response in Navigation World Models**](https://arxiv.org/abs/2506.17670)<br>
 Xu Zhu, Bohan Xiong, **Xutong Liu**, Zhi-Qi Cheng.<br>
 Accepted by the AAAI Workshop on Geometric and Spatial Reasoning in Vision-Language Models (**AAAI GSR-VLM Workshop**), 2027.<br>
+
+- **[Preprint '26]** [**Multi-Turn Semantic Caching for Low-Cost LLM Serving**](https://arxiv.org/abs/2611.01077)<br>
+Shubing Yang, **Xutong Liu**, Dongfang Zhao.<br>
+[[arXiv]](https://arxiv.org/html/2611.23606v1) [[code]](https://github.com/githubullet/VIBRA)<br>
 
 2026
 ------
