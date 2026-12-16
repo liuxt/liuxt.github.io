@@ -76,11 +76,11 @@ Fatemeh Ghaffari, Siddarth Sitaraman, **Xutong Liu#**, Xuchuang Wang, Mohammad H
 ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (**KDD**), 2026. (Acceptance rate 18.5%).<br>
 [[arXiv]](https://arxiv.org/pdf/2511.03074) **TL;DR:** M²UCB-V makes cascading bandits for online learning to rank robust to click fraud and other corrupted feedback by combining a calibrated mean-of-medians estimator with a variance-aware UCB and model selection over unknown corruption levels, attaining $$O(KC + K\log T/\Delta)$$ regret that is optimal without corruption and grows only additively with the total corruption $$C$$.<br>
 
-- **[<font color="red">INFOCOM '26</font>, 🏆<font color="red">Top 10 papers in INFOCOM '26</font>]** [**Constraint-Aware Combinatorial Bandits: Theoretical Foundations and Network Applications**](https://arxiv.org/abs/2405.16587)<br>
+- **[<font color="red">INFOCOM '26</font>, 🏆<font color="red">Top 10 papers in INFOCOM '26</font>]** [**Constraint-Aware Combinatorial Bandits: Theoretical Foundations and Network Applications**](https://ieeexplore.ieee.org/document/11571205)<br>
 Xiangxiang Dai, Jin Li, **Xutong Liu#**, Anqi Yu, John C.S. Lui.<br>
 IEEE International Conference on Computer Communications (INFOCOM), 2026 (10/1740 = 0.6%).<br>
 **Top 10 papers in INFOCOM 2026 and selected as fast-track for IEEE Transactions on Networking**.<br>
-[[arXiv version]](https://arxiv.org/abs/2405.16587) **TL;DR:** A general framework for combinatorial bandits under cost or budget constraints with versatile reward models (e.g., any-win and all-win), solving the NP-hard constrained selection via relaxation and discretization-rounding with regret and violation guarantees, applied to networked settings such as cost-constrained multi-LLM serving.<br>
+[[IEEE Xplore]](https://ieeexplore.ieee.org/document/11571205) [[arXiv version]](https://arxiv.org/abs/2405.16587) **TL;DR:** A general framework for combinatorial bandits under cost or budget constraints with versatile reward models (e.g., any-win and all-win), solving the NP-hard constrained selection via relaxation and discretization-rounding with regret and violation guarantees, applied to networked settings such as cost-constrained multi-LLM serving.<br>
 
 - **<font color="blue">[INFOCOM '26]</font>** [**Faster, Smaller, and Smarter: Task-Aware Expert Merging for Online MoE Inference**](https://arxiv.org/abs/2509.19781)<br>
 Ziyi Han, **Xutong Liu#**, Ruiting Zhou#, Xiangxiang Dai, John C.S. Lui.<br>
