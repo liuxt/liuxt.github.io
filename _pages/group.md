@@ -12,7 +12,7 @@ Just as well-designed power grids ensure electricity reaches every corner of the
 
 ---
 ## Student Recruitment
-I am a Tenure-Track Assistant Professor at the University of Washington (Tacoma campus, ~30 miles from the Seattle campus). I am recruiting **self-motivated PhD students (in 2027 fall), graduate researchers, and undergraduate interns (both in-person and remote)** for our **LEAD** research group (**L**earning, **E**valuation, and **A**dvanced **D**ecision-making), focusing on theory and/or application frontiers of **multi-agent reinforcement learning, combinatorial online learning, cost-effective LLM, and AI for networks**. 
+I am a Tenure-Track Assistant Professor at the University of Washington (Tacoma campus, ~30 miles from the Seattle campus). I am recruiting graduate researchers and undergraduate interns (both in-person and remote)** for our **LEAD** research group (**L**earning, **E**valuation, and **A**dvanced **D**ecision-making), focusing on theory and/or application frontiers of **multi-agent reinforcement learning, combinatorial online learning, cost-effective LLM, and AI for networks**. 
 
 Students will have opportunities to collaborate with leading researchers from **UW, CMU, UMass Amherst, Microsoft Research, and Adobe**, etc. I can recommend outstanding students for exchange visits to top schools or internships/jobs at top companies or research institutes.
 
