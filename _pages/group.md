@@ -12,7 +12,7 @@ Just as well-designed power grids ensure electricity reaches every corner of the
 
 ---
 ## Student Recruitment
-I am a Tenure-Track Assistant Professor at the University of Washington (Tacoma campus, ~30 miles from the Seattle campus). I am recruiting graduate researchers and undergraduate interns (both in-person and remote)** for our **LEAD** research group (**L**earning, **E**valuation, and **A**dvanced **D**ecision-making), focusing on theory and/or application frontiers of **multi-agent reinforcement learning, combinatorial online learning, cost-effective LLM, and AI for networks**. 
+I am a Tenure-Track Assistant Professor at the University of Washington (Tacoma campus, ~30 miles from the Seattle campus). I am recruiting graduate researchers and undergraduate interns (both in-person and remote) for our **LEAD** research group (**L**earning, **E**valuation, and **A**dvanced **D**ecision-making), focusing on theory and/or application frontiers of **multi-agent reinforcement learning, combinatorial online learning, cost-effective LLM, and AI for networks**. 
 
 Students will have opportunities to collaborate with leading researchers from **UW, CMU, UMass Amherst, Microsoft Research, and Adobe**, etc. I can recommend outstanding students for exchange visits to top schools or internships/jobs at top companies or research institutes.
 
@@ -24,20 +24,20 @@ If you're interested in joining us, please contact me with a one-page research s
 ## Student Mentoring Experience (with highlights of student first-authored works and scholarships)
 
 ### University of Washington, CSS
-- **Junkai Wang** (undergraduate & master student in EE at Fudan University $\rightarrow$ Ph.D. student in CSS at UW), 2026-Present:  **<font color="blue">IEEE TON '26</font>** $\times 1$, **<font color="blue">INFOCOM '25</font>** $\times 1$,  **<font color="orange">2026 UW GSFEI Top Scholar Award</font>**, **AISTATS '27 in submission**
-- **Ebod Shojaei** (Incoming Master Student in CSS at UW), 2026-Present
+- **Junkai Wang** (undergraduate & master student in EE at Fudan University $\rightarrow$ Ph.D. student in CSS at UW under my supervision), 2026-Present:  **<font color="blue">IEEE TON '26</font>** $\times 1$, **<font color="blue">INFOCOM '25</font>** $\times 1$,  **<font color="orange">2026 UW GSFEI Top Scholar Award</font>**, **AISTATS '27 in submission**
+- **Shuhuan Hu** (Undergraduate intern from Applied Math at UW), 2026-Present: **<font color="blue">ICLR '27</font>** $\times 1$
+- **Selly Beyene** (Master in CSS at UW), 2026-Present
+- **Ebod Shojaei** (Master Student in CSS at UW), 2026-Present
 - **Bohan Xiong** (Master Student in CSS at UW), 2026-Present
 - **Faiz Ahmed** (Master Student in CSS at UW), 2026-Present
 - **Adil Nadeem** (Master Student in CSS at UW), 2026-Present
-- **Neelim Mahbub** (Undergraduate in CSS at UW), 2026-Present
-- **Shuhuan Hu** (Undergraduate intern from Applied Math at UW Seattle), 2026-Present: **<font color="blue">ICLR '27</font>** $\times 1$ (first paper)
-- **Selly Beyene** (Master in CSS at UW), 2026-Present: **MLSys '27 in submission** <br>
+- **Neelim Mahbub** (Undergraduate in CSS at UW), 2026-Present<br>
  
 
 
 ### Carnegie Mellon University (with Prof. Carlee Joe-Wong), ECE
 - [Jingyuan Liu](https://scholar.google.com/citations?user=VzIIKEIAAAAJ&hl=zh-CN) (visiting undergraduate student at CMU from NJU $\rightarrow$  Ph.D. program in IEOR at **UC Berkeley**), 2024-Present: **ICML '26 workshop** $\times 1$ <br>
-- [Baran Atalar](https://scholar.google.com/citations?user=y_jG3tEAAAAJ&hl=en) (Ph.D. student in ECE at CMU), 2025-Present: **<font color="blue">INFOCOM '26</font>** $\times 1$, **<font color="blue">Mobihoc '26</font>** $\times 1$, **MLSys '27 in submission** <br>
+- [Baran Atalar](https://scholar.google.com/citations?user=y_jG3tEAAAAJ&hl=en) (Ph.D. student in ECE at CMU), 2025-Present: **<font color="blue">INFOCOM '26</font>** $\times 1$, **<font color="blue">Mobihoc '26</font>** $\times 1$ <br>
 - [Blessed Guda](https://www.linkedin.com/in/blessed-guda/) (Ph.D. student in ECE at CMU), 2026-Present<br>
 - [Haoran Zhang](https://scholar.google.com/citations?user=dCwEC9YAAAAJ&hl=en) (master student at CMU $\rightarrow$ Ph.D. student in ECE at UT Austin), 2025-Present: **<font color="blue">UAI '26</font>** $\times 1$ <br>
 - [Hanqing Yang](https://happyeureka.github.io/) (Ph.D. student in ECE at CMU), 2025-2026
