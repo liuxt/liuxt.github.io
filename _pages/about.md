@@ -124,17 +124,14 @@ The 38th International Conference on Machine Learning (**ICML**), **Long Oral**,
 
 News
 ======
-- **Dec 2026**: Two papers have been accepted by **ICLR 2027**: "[Contextual Combinatorial Bandits with Post-Serving Contexts](https://openreview.net/forum?id=7gTi76hpVy)" and "[Frequency-Agnostic Online Clustering of Bandits via Local Certification](https://openreview.net/forum?id=OTn4LX7KlD)". Special congratulations to our undergraduate intern, Shuhuan Hu from the Department of Applied Mathematics at UW Seattle, on his first paper acceptance!
+- **Dec 2026**: Two papers have been accepted by **ICLR 2027**: "[Contextual Combinatorial Bandits with Post-Serving Contexts](https://openreview.net/forum?id=7gTi76hpVy)" and "[Frequency-Agnostic Online Clustering of Bandits via Local Certification](https://openreview.net/forum?id=OTn4LX7KlD)". Special congratulations to our undergraduate intern, Shuhuan Hu from the Department of Applied Mathematics at UW Seattle, on his **first paper acceptance**!
 - **Dec 2026**: Our project "[Collaborative Research: NeTS: MIRROR: Mutually-aware Intelligent RAN-App Resource Optimization for Real-time Mobile Applications](https://www.nsf.gov/awardsearch/show-award?AWD_ID=2615737)" has been awarded by the National Science Foundation (NSF), with a total budget of $752K. I serve as the PI at CSS@UW, in collaboration with Prof. Carlee Joe-Wong (ECE@CMU), Prof. Bo Ji (CS@VT), and Prof. Lingjia Liu (ECE@VT). Big thank you to NSF and my collaborators!
 - **Oct 2026**: I am invited as an Area Chair for ICML 2027.
 - **Aug 2026**: As one of the **top ten papers in INFOCOM '26**, our paper has been recommended as fast-track for IEEE Transactions on Networking. 
 - **July 2026**: I am invited as an SPC for AAAI 2027.
 - **May 2026**: Our incoming Ph.D. student, Junkai Wang, received the [2026 UW GSFEI Top Scholar Award](https://facstaff.grad.uw.edu/advising-resources/funding-management/awards-funding-support/gsfei-top-scholar-awards/). Congratulations, Junkai!
-- **April 2026**: Our incoming Ph.D. student, Junkai Wang from Fudan University, received his first journal acceptance from **IEEE Transactions on Networking** (TON). Congratulations, Junkai!
 - **April 2026**: Our undergraduate intern, Jingyuan Liu from Nanjing University, is admitted to the **IEOR PhD program @ UC Berkeley**. Congratulations, Jingyuan!
 - **April 2026**: I am invited as a TPC for IEEE INFOCOM 2027 and ACM Mobihoc 2026.
-- **Dec. 2025**: Our works on LLM caching, MoE model merging, and constraint-aware combinatorial bandits have been accepted by **INFOCOM** 2026. 
-- **Nov. 2025**: I am invited as a web chair for the 32nd International European Conference on Parallel and Distributed Computing (**Euro-Par** 2026).
 - **Sept. 2025**: I join the University of Washington - Tacoma as a Tenure-Track Assistant Professor In CSS.
 - **June. 2025**: I am invited as a TPC for ACM SIGMETRICS 2026 and ACM e-Energy 2026!
 - **May. 2025**: Our paper “**Combinatorial Logistic Bandits**” has been selected as one of the [Best Paper Runner-Up at SIGMETRICS 2025](https://www.sigmetrics.org/sigmetrics2025/)!
