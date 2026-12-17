@@ -10,6 +10,16 @@ author_profile: true
 (#corresponding author, \*equal contribution)<br>
 
 
+- **<font color="blue">[ICLR '27]</font>** [**Contextual Combinatorial Bandits with Post-Serving Contexts**](https://openreview.net/forum?id=7gTi76hpVy)<br>
+Shuhuan Hu, Junkai Wang, Jinhang Zuo, John C.S. Lui, **Xutong Liu**.<br>
+The 15th International Conference on Learning Representations (**ICLR**), 2027.<br>
+[[OpenReview]](https://openreview.net/forum?id=7gTi76hpVy) [[PDF]](https://openreview.net/pdf?id=7gTi76hpVy) **TL;DR:** Studies contextual combinatorial bandits where part of each item's context is revealed only after the action is served, and learns the relationship between pre- and post-serving contexts so the learner can still make near-optimal combinatorial decisions with sublinear regret.<br>
+
+- **<font color="blue">[ICLR '27]</font>** [**Frequency-Agnostic Online Clustering of Bandits via Local Certification**](https://openreview.net/forum?id=OTn4LX7KlD)<br>
+Zeyu Zhang, Maoli Liu, Xiangxiang Dai, Zhuohua Li, Xuchuang Wang, **Xutong Liu**, Mohammad Hajiesmaili, John C.S. Lui.<br>
+The 15th International Conference on Learning Representations (**ICLR**), 2027.<br>
+[[OpenReview]](https://openreview.net/forum?id=OTn4LX7KlD) [[PDF]](https://openreview.net/pdf?id=OTn4LX7KlD) **TL;DR:** Proposes an online clustering-of-bandits algorithm that identifies user clusters through local certification, removing the usual assumption that users arrive with uniform or known frequencies while keeping strong regret guarantees.<br>
+
 - **<font color="blue">[INFOCOM '27]</font>** [**Before the Window Closes: Thermal-Aware Elastic Onboard Inference for LEO Satellites**](https://xutongliu.me/publications/)<br>
 Qi Yang, Fan Sun, Fang Dong, **Xutong Liu**, Jian Zhou.<br>
 Accepted by the IEEE International Conference on Computer Communications (**INFOCOM**), 2027 (Acceptance rate: 16.8%).<br>

@@ -30,7 +30,7 @@ If you're interested in joining us, please contact me with a one-page research s
 - **Faiz Ahmed** (Master Student in CSS at UW), 2026-Present
 - **Adil Nadeem** (Master Student in CSS at UW), 2026-Present
 - **Neelim Mahbub** (Undergraduate in CSS at UW), 2026-Present
-- **Shuhuan Hu** (Undergraduate in Applied Math at UW), 2026- Present: **ICLR '27 in submission**
+- **Shuhuan Hu** (Undergraduate intern from Applied Math at UW Seattle), 2026-Present: **<font color="blue">ICLR '27</font>** $\times 1$ (first paper)
 - **Selly Beyene** (Master in CSS at UW), 2026-Present: **MLSys '27 in submission** <br>
  
 
@@ -50,7 +50,7 @@ If you're interested in joining us, please contact me with a one-page research s
 ### The Chinese University of Hong Kong  (with Prof. John C.S. Lui), CSE
 - [Xiangxiang Dai](https://xiangxdai.github.io/) (Ph.D. student in CSE at CUHK), 2023-Present: **<font color="blue">TMC '26</font>** $\times 1$, **<font color="blue">AIJ '26</font>** $\times 1$, **<font color="blue">INFOCOM '26</font>** $\times 1$, **<font color="blue">KDD '25</font>** $\times 1$, **<font color="blue">IEEE ToN</font>** $\times 1$, **<font color="blue">ACM MM '24</font>** $\times 1$<br>
 - [Ziyi Han](https://ziyihanzyh.github.io/) (Ph.D. student in CSE at CUHK), 2024-Present: **<font color="blue">NeurIPS '26</font>** $\times 1$, **<font color="blue">INFOCOM '26</font>** $\times 1$ <br>
-- [Zeyu Zhang](https://zeyuzhangzyz.github.io/) (Ph.D. student in CSE at CUHK), 2024-Present: **<font color="blue">NeurIPS '26</font>** $\times 1$, **ICLR '27 in submission** <br>
+- [Zeyu Zhang](https://zeyuzhangzyz.github.io/) (Ph.D. student in CSE at CUHK), 2024-Present: **<font color="blue">NeurIPS '26</font>** $\times 1$, **<font color="blue">ICLR '27</font>** $\times 1$ <br>
 - [Zhiyong Wang](https://zhiyongwangwzy.github.io/) (Ph.D. student in CSE at CUHK & visiting student at Cornell), 2022-2023:  **<font color="blue">NeurIPS '23</font>** $\times 1$, **<font color="blue">AAAI '23</font>** $\times 1$<br>
 - [Yu-Zhen Janice CHEN](https://jjanicechen.com/) (undergraduate student at CUHK $\rightarrow$ Ph.D. in CICS at UMass Amherst), 2017-2018: **<font color="blue">Network Science Journal</font>** $\times 1$<br>
 
